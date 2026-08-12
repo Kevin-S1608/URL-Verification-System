@@ -1,0 +1,6 @@
+URL,Protocol,Domain,URL Length,Domain Length,Risk Score,Verdict
+https://google.com,https,google.com,18,10,0,SAFE
+https://google.com,https,google.com,18,10,0,SAFE
+https://example.com/login,https,example.com,25,11,15,SAFE
+http://192.168.1.25/login,http,192.168.1.25,25,12,85,HIGH RISK
+https://google.com,https,google.com,18,10,0,SAFE
